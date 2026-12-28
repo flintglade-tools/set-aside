@@ -90,7 +90,7 @@ def waiting():
     if sum(usd.values()) < 10000:
         sys.exit("The total fell too far to be real. Keeping the old list.")
     show = [(u, v) for u, v in top if u.replace("https://github.com/", "") not in DECLINED]
-    return {"date": datetime.date.today().isoformat(), "projects": len(top), "usd": round(sum(v for _, v in top)),
+    return {"date": datetime.date.today().isoformat(), "projects": len(show), "usd": round(sum(v for _, v in show)),
             "list": [{"repo": u.replace("https://github.com/", ""), "usd": round(v), "from": funders(u, on[u]) if v >= 100 else []} for u, v in show]}
 
 
