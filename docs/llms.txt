@@ -1,0 +1,26 @@
+# Set Aside
+
+> Shows money that has been set aside for an open source project and not collected: donations on Drips, payments from Ecosyste.ms Funds, and pump.fun coin fees pointed at a GitHub account.
+
+## For people
+
+- [Look up a repository or an account](https://flintglade-tools.github.io/set-aside/): add `?repo=owner/name` to look one up from a link
+
+## For programs
+
+- [waiting.json](https://flintglade-tools.github.io/set-aside/waiting.json), refreshed daily: projects with at least $1 waiting on Drips. `date`, `projects`, `usd` (total) and `list`, where each entry has `repo`, `usd` and, from $100 up, `from` (who set it aside).
+- [coins.txt](https://flintglade-tools.github.io/set-aside/coins.txt), refreshed daily: one `id amount` a line, where `id` is a GitHub account number (`https://api.github.com/users/NAME` gives it) and `amount` is the SOL waiting in pump.fun fees, from 0.02 up.
+- One project on Drips, live: POST a `projectByUrl` query to `https://gql-api.drips.network/`
+- One project at Ecosyste.ms Funds, live: `https://funds.ecosyste.ms/api/v1/projects/lookup?url=https://github.com/OWNER/NAME`
+
+## Collecting it
+
+- Drips: the repository's owner claims it at `https://www.drips.network/app/projects/github/OWNER/NAME`, which asks for a `FUNDING.json` file in the repository. [Open Source Collective](https://docs.oscollective.org/campaigns-and-partnerships/drips) can collect for projects it hosts.
+- Ecosyste.ms Funds: add a funding link to the repository's `FUNDING.yml`.
+- pump.fun: sign in there with the GitHub account.
+
+## More
+
+- [Source, MIT](https://github.com/flintglade-tools/set-aside)
+- [Relink](https://flintglade-tools.github.io/relink/llms.txt): dead affiliate links and their repair
+- [Flintglade](https://flintglade.com/llms.txt)
