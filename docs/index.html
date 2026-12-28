@@ -24,13 +24,13 @@
   <form id="look">
     <label for="repo">Your GitHub repository, or just your account name</label>
     <div class="ask"><input id="repo" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="owner/repository" required><button class="btn main">Look</button></div>
-    <p class="note" id="note" role="status">Nothing to sign and nothing to connect. The page only reads public records.</p>
+    <p class="note" id="note" role="status"></p>
   </form>
   <div class="answers" id="answers" aria-live="polite"></div>
 </div>
 
 <section class="band"><div class="wrap">
-  <div class="head"><h2 id="total">Waiting on Drips</h2><p>Drips holds donations on a public blockchain until the repository’s owner collects them. Amounts are in today’s dollars.</p></div>
+  <div class="head"><h2 id="total">Waiting on Drips</h2><p>Drips holds donations on a public blockchain until the repository’s owner collects them.</p></div>
   <ol class="rows" id="rows"></ol>
   <div class="acts" id="more"></div>
 </div></section>
@@ -44,7 +44,7 @@
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Set Aside is free, open source and made by Flintglade. We take no share and never ask for a wallet, a key or a password. If somebody does in our name, it isn’t us. If this found you money and you’d like to say thanks, you can add <code>flintglade-tools/set-aside</code> to your splits on Drips.</p><a href="https://github.com/flintglade-tools/set-aside/issues">Report a mistake</a></div></footer>
+<footer><div class="wrap"><p><a href="https://flintglade.com">Flintglade</a> never asks for a wallet, a key or a password. To say thanks for money you found here, add <code>flintglade-tools/set-aside</code> to your splits on Drips.</p><a href="https://github.com/flintglade-tools/set-aside/issues">Report a mistake</a></div></footer>
 <script type="module" src="app.js"></script>
 </body>
 </html>
