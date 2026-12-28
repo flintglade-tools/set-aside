@@ -50,7 +50,7 @@ async function look(raw) {
     const line = (await (await fetch('coins.txt')).text()).split('\n').find((l) => l.startsWith(u.id + ' '))
     if (!line) return answer('Nothing', 'in coin fees', p('No coin on pump.fun is sending them here.'))
     const org = u.type === 'Organization'
-    return answer(`${line.split(' ')[1]} SOL`, `in coin fees for ${u.login}`, p(org ? 'A public member can try collecting them at pump.fun, which often fails for organizations.' : 'Sign in with GitHub at pump.fun to collect them.', ' It can look like backing the coin, and it may be taxed.'))
+    return answer(`${line.split(' ')[1]} SOL`, `in coin fees for ${u.login}`, p(org ? 'A public member can try to collect them at pump.fun. It hasn’t worked for every organization.' : 'Sign in with GitHub at pump.fun to collect them.', ' It can look like backing the coin, and it may be taxed.'))
   }).catch((e) => (e.status === 404 ? answer('No such account', 'on GitHub', p('Check the spelling.')) : null)))
   out.replaceChildren(...(await Promise.all(jobs)).filter(Boolean))
   $('note').textContent = ''
