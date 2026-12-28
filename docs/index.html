@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set Aside: is money waiting for your open source project?</title>
+<meta name="description" content="People have set aside money for open source projects whose maintainers were never told. Type a repository to see what is waiting, who put it there and how to collect it.">
+<link rel="canonical" href="https://flintglade-tools.github.io/set-aside/">
+<meta property="og:title" content="Is money waiting for your project?">
+<meta property="og:description" content="Type a repository to see what has been set aside for it, by whom, and how to collect it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f2df7a'/%3E%3Cpath d='M7 12h18v13H7zM11 12V8h10v4M13 18h6' stroke='%23221d12' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><strong>Set Aside</strong><a href="https://github.com/flintglade-tools/set-aside">Source</a></div></header>
+<main>
+<div class="wrap hero">
+  <div class="say">
+    <h1>Is money waiting for your project?</h1>
+    <p>People set money aside for open source, and the maintainers often never hear about it.</p>
+  </div>
+  <form id="look">
+    <label for="repo">Your GitHub repository, or just your account name</label>
+    <div class="ask"><input id="repo" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="owner/repository" required><button class="btn main">Look</button></div>
+    <p class="note" id="note" role="status">Nothing to sign and nothing to connect. The page only reads public records.</p>
+  </form>
+  <div class="answers" id="answers" aria-live="polite"></div>
+</div>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2 id="total">Waiting on Drips</h2><p>Drips holds donations on a public blockchain until the repository’s owner collects them. Amounts are in today’s dollars.</p></div>
+  <ol class="rows" id="rows"></ol>
+  <div class="acts" id="more"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Where it comes from</h2></div>
+  <div class="steps">
+    <div><h3>Drips</h3><p>Funders split donations across the projects they depend on. To collect, sign in at <a href="https://www.drips.network/app">drips.network</a>, claim the repository and add the small <code>FUNDING.json</code> file it gives you. Open Source Collective can <a href="https://docs.oscollective.org/campaigns-and-partnerships/drips">collect for projects it hosts</a>.</p></div>
+    <div><h3>Ecosyste.ms Funds</h3><p>Companies pay into a fund per language, and it pays the most used projects from $50 a month. A project with no funding link can’t be paid, and its share goes to the others.</p></div>
+    <div><h3>Coin fees</h3><p>Strangers launch coins on pump.fun and point the trading fees at a GitHub account. Only that account can collect them. Taking the money can look like backing the coin, and it may be taxed. Leaving it there is a fine answer.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Set Aside is free, open source and made by Flintglade. We take no share and never ask for a wallet, a key or a password. If somebody does in our name, it isn’t us. If this found you money and you’d like to say thanks, you can add <code>flintglade-tools/set-aside</code> to your splits on Drips.</p><a href="https://github.com/flintglade-tools/set-aside/issues">Report a mistake</a></div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

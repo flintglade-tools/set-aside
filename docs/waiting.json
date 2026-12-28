@@ -1,0 +1,1104 @@
+{
+"date": "2026-12-28",
+"projects": 175,
+"usd": 127000,
+"list": [
+{
+"repo": "safe-global/safe-contracts",
+"usd": 13642,
+"from": [
+"Radworks Grants Dependencies",
+"radicle-dev/radicle-grants"
+]
+},
+{
+"repo": "paulmillr/noble-curves",
+"usd": 6896,
+"from": [
+"wevm/viem",
+"ethers-io/ethers.js",
+"starknet-io/starknet.js"
+]
+},
+{
+"repo": "paulmillr/scure-base",
+"usd": 4999,
+"from": [
+"ENS Ecosystem Term 5 Grant"
+]
+},
+{
+"repo": "paulmillr/noble-hashes",
+"usd": 4999,
+"from": [
+"ENS Ecosystem Term 5 Grant"
+]
+},
+{
+"repo": "microsoft/TypeScript",
+"usd": 1955,
+"from": [
+"gemstation/gemforge",
+"zap-studio/monorepo",
+"seetadev/Storacha-Solana-SDK"
+]
+},
+{
+"repo": "mochajs/mocha",
+"usd": 1954,
+"from": [
+"websockets/ws",
+"ethers-io/ethers.js"
+]
+},
+{
+"repo": "diesel-rs/diesel",
+"usd": 1792,
+"from": [
+"graphprotocol/graph-node"
+]
+},
+{
+"repo": "hyperium/hyper",
+"usd": 1792,
+"from": [
+"graphprotocol/graph-node",
+"alexliesenfeld/httpmock"
+]
+},
+{
+"repo": "mishoo/UglifyJS",
+"usd": 1594,
+"from": [
+"ethers-io/ethers.js"
+]
+},
+{
+"repo": "Oky-period-tracker/periodtracker",
+"usd": 1137,
+"from": [
+"UNICEF powered Digital Public Goods"
+]
+},
+{
+"repo": "UNICEFECAR/parenting-app-bebbo-mobile",
+"usd": 1137,
+"from": [
+"UNICEF powered Digital Public Goods",
+"My Drip List"
+]
+},
+{
+"repo": "rapidpro/rapidpro",
+"usd": 1137,
+"from": [
+"UNICEF powered Digital Public Goods"
+]
+},
+{
+"repo": "primeroIMS/primero",
+"usd": 1137,
+"from": [
+"UNICEF powered Digital Public Goods"
+]
+},
+{
+"repo": "unicef/hope",
+"usd": 1137,
+"from": [
+"UNICEF powered Digital Public Goods"
+]
+},
+{
+"repo": "tailwindlabs/tailwindcss",
+"usd": 998,
+"from": [
+"snapshot-labs/snapshot",
+"wslyvh/nexth"
+]
+},
+{
+"repo": "ethereum/solidity",
+"usd": 921,
+"from": [
+"Zoltu/deterministic-deployment-proxy"
+]
+},
+{
+"repo": "rahulnyk/knowledge_graph",
+"usd": 893,
+"from": [
+"Open Source AI Projects"
+]
+},
+{
+"repo": "avajs/ava",
+"usd": 689,
+"from": [
+"OpenZeppelin/openzeppelin-contracts"
+]
+},
+{
+"repo": "vuejs/core",
+"usd": 671,
+"from": [
+"My Dependencies \ud83d\udc8e",
+"snapshot-labs/snapshot"
+]
+},
+{
+"repo": "WalletConnect/web3modal",
+"usd": 489,
+"from": [
+"wslyvh/nexth"
+]
+},
+{
+"repo": "drand/kyber-bls12381",
+"usd": 377,
+"from": [
+"drand/drand"
+]
+},
+{
+"repo": "go-chi/chi",
+"usd": 377,
+"from": [
+"drand/drand"
+]
+},
+{
+"repo": "BurntSushi/toml",
+"usd": 377,
+"from": [
+"drand/drand"
+]
+},
+{
+"repo": "drand/kyber",
+"usd": 377,
+"from": [
+"drand/drand"
+]
+},
+{
+"repo": "etcd-io/bbolt",
+"usd": 377,
+"from": [
+"drand/drand"
+]
+},
+{
+"repo": "spruceid/siwe",
+"usd": 326,
+"from": [
+"wslyvh/nexth"
+]
+},
+{
+"repo": "nullchinchilla/earendil",
+"usd": 325,
+"from": [
+"Projects that inspired me at EthCC 2023"
+]
+},
+{
+"repo": "saadeghi/daisyui",
+"usd": 324,
+"from": [
+"wslyvh/nexth",
+"vpavlin/qaku"
+]
+},
+{
+"repo": "kmish9685/realfi-kenyan-women-story",
+"usd": 301,
+"from": []
+},
+{
+"repo": "vitejs/vite",
+"usd": 288,
+"from": [
+"drips-network/app",
+"My Dependencies \ud83d\udc8e",
+"efstajas/svelte-stepper"
+]
+},
+{
+"repo": "ethers-io/ethers.js",
+"usd": 285,
+"from": [
+"ArqosLabs/FilDOS",
+"drips-network/app"
+]
+},
+{
+"repo": "sveltejs/svelte",
+"usd": 285,
+"from": [
+"Test",
+"drips-network/app"
+]
+},
+{
+"repo": "Microsoft/TypeScript",
+"usd": 280,
+"from": []
+},
+{
+"repo": "chainupcloud/chainupcloud",
+"usd": 269,
+"from": [
+"Test Transaction R4",
+"FIL-RetroPGF-2 Phase 3 Distribution"
+]
+},
+{
+"repo": "Modolo-oss/Proofsy-v2",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "spyros-zikos/borrow4good",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "Ayushjain2205/impact-go-web",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "FernandoMay/realfi",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "Modolo-oss/Proofsy-GPU",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "akira-syou/computeproof",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "dumprahul/tasket",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "filippello/ecoagent_irl",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "nionis/freedom-kit",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "sushmitsarmah/realfi_hack",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "etherwave-labs/realfi-hackathon",
+"usd": 258,
+"from": [
+"Funding the Commons RealFi Hackathon 2025"
+]
+},
+{
+"repo": "bigbluebutton/plugin-generic-link-share",
+"usd": 258,
+"from": []
+},
+{
+"repo": "acornjs/acorn",
+"usd": 250,
+"from": [
+"rollup/rollup"
+]
+},
+{
+"repo": "mermaid-js/mermaid",
+"usd": 250,
+"from": [
+"rollup/rollup"
+]
+},
+{
+"repo": "codemirror/commands",
+"usd": 250,
+"from": [
+"rollup/rollup"
+]
+},
+{
+"repo": "oif-admin/funding",
+"usd": 200,
+"from": [
+"Test Transaction 3",
+"FIL-RetroPGF-2: Phase 4 Distribution"
+]
+},
+{
+"repo": "primitivefinance/arbiter",
+"usd": 176,
+"from": []
+},
+{
+"repo": "eslint/eslint",
+"usd": 173,
+"from": [
+"drips-network/app",
+"websockets/ws",
+"prettier/prettier"
+]
+},
+{
+"repo": "signalapp/libsignal",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "gausslabs/obfustopia",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "fluidkey/fluidkey-stealth-account-kit",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "rarimo/passport-contracts",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "iden3/iden3js",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "monero-project/monero",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "fileverse/fileverse-ddoc",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "polybase/payy",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "anyproto/anytype-ts",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "anondotworld/anonworld",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "ProtonMail/WebClients",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "zkpassport/circuits",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "zk-passport/openpassport",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "Electric-Coin-Company/zashi",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "anon-aadhaar/anon-aadhaar",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "nymtech/nym-vpn-client",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "hoprnet/hoprnet",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "simplex-chat/simplex-chat",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "MoneroNodo/Nodo",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "WalletWasabi/WalletWasabi",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "zkemail/zk-email-verify",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "v2ray/v2ray-core",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "superbacked/superbacked",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "kagisearch/smallweb",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "GrapheneOS/hardened_malloc",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "AztecProtocol/noir-starter",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "darkrenaissance/darkfi",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "cursive-team/connections",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "radicle-dev/radicle-desktop",
+"usd": 132,
+"from": []
+},
+{
+"repo": "markqvist/Reticulum",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "torproject/tor",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "nobitex/eip7503.org",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "predicatelabs/predicate-operator",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "akash-network/akash-chat",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "penumbra-zone/penumbra",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "Railgun-Community/engine",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "idos-network/idos-sdk-js",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "0xbow-io/privacy-pools-core",
+"usd": 132,
+"from": [
+"Favorite Pro-Privacy Project"
+]
+},
+{
+"repo": "anoma/namada",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "brave/wallet-standard-brave",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "tlsnotary/tlsn",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "risc0/risc0",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "sethforprivacy/silentpaymentsxyz",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "gnosisguild/enclave",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "element-hq/element-web",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "QUBIP/pq-identity.rs",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "0xPolygonID/issuer-node",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "FhenixProtocol/BlindAuction",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "retoaccess1/haveno-reto",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "brech1/keaki",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "privacy-scaling-explorations/zkevm-circuits",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "0xPolygonMiden/miden-vm",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "eigerco/lightray",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "OwnID/passkeys",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "haveno-dex/haveno",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "Inco-fhevm/confidential-erc20-framework",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "privacy-scaling-explorations/rln",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "privacy-scaling-explorations/zk-eigentrust",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "zama-ai/fhevm",
+"usd": 132,
+"from": []
+},
+{
+"repo": "urbit/urbit",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "FhenixProtocol/fheos",
+"usd": 132,
+"from": []
+},
+{
+"repo": "brave-experiments/DiStefano",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "alephium/alephium",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "rot256/research-we-kzg",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "Tribler/software-based-PUF",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "dalgu90/splitnet-wrn",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "brave/sniproxy",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "MinaProtocol/gpu-groth16-prover-3x",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "0xPARC/circom-starter",
+"usd": 132,
+"from": [
+"Exciting Innovation"
+]
+},
+{
+"repo": "antlr/antlr4",
+"usd": 79,
+"from": []
+},
+{
+"repo": "storacha/ipfs-car",
+"usd": 74,
+"from": []
+},
+{
+"repo": "solana-foundation/anchor",
+"usd": 74,
+"from": []
+},
+{
+"repo": "solana-foundation/solana-web3.js",
+"usd": 74,
+"from": []
+},
+{
+"repo": "storacha/upload-service",
+"usd": 74,
+"from": []
+},
+{
+"repo": "Operational-Transformation/ot.js",
+"usd": 62,
+"from": []
+},
+{
+"repo": "socketio/socket.io",
+"usd": 62,
+"from": []
+},
+{
+"repo": "codemirror/codemirror5",
+"usd": 62,
+"from": []
+},
+{
+"repo": "twbs/bootstrap",
+"usd": 62,
+"from": []
+},
+{
+"repo": "filecoin-project/lotus",
+"usd": 38,
+"from": []
+},
+{
+"repo": "radicle-dev/heartwood",
+"usd": 32,
+"from": []
+},
+{
+"repo": "ipfs/kubo",
+"usd": 30,
+"from": []
+},
+{
+"repo": "egoist/tsup",
+"usd": 25,
+"from": []
+},
+{
+"repo": "resend/resend-node",
+"usd": 25,
+"from": []
+},
+{
+"repo": "upstash/qstash-js",
+"usd": 25,
+"from": []
+},
+{
+"repo": "expressjs/express",
+"usd": 25,
+"from": []
+},
+{
+"repo": "drizzle-team/drizzle-orm",
+"usd": 25,
+"from": []
+},
+{
+"repo": "postcss/postcss",
+"usd": 21,
+"from": []
+},
+{
+"repo": "typescript-eslint/typescript-eslint",
+"usd": 21,
+"from": []
+},
+{
+"repo": "babel/babel",
+"usd": 21,
+"from": []
+},
+{
+"repo": "storacha/ucanto",
+"usd": 15,
+"from": []
+},
+{
+"repo": "web3-storage/web3.storage",
+"usd": 15,
+"from": []
+},
+{
+"repo": "rsms/inter",
+"usd": 9,
+"from": []
+},
+{
+"repo": "phosphor-icons/core",
+"usd": 9,
+"from": []
+},
+{
+"repo": "twitter/twemoji",
+"usd": 9,
+"from": []
+},
+{
+"repo": "orbitdb/orbitdb",
+"usd": 9,
+"from": []
+},
+{
+"repo": "multiformats/js-multiformats",
+"usd": 9,
+"from": []
+},
+{
+"repo": "allo-protocol/allo-v2",
+"usd": 4,
+"from": []
+},
+{
+"repo": "cometh-hq/connect-sdk",
+"usd": 4,
+"from": []
+},
+{
+"repo": "chimple/chimple",
+"usd": 4,
+"from": []
+},
+{
+"repo": "psiegman/epublib",
+"usd": 4,
+"from": []
+},
+{
+"repo": "bookdash/bookdash-android-app",
+"usd": 4,
+"from": []
+},
+{
+"repo": "cboard-org/cboard",
+"usd": 4,
+"from": []
+},
+{
+"repo": "maqsoftware/Pehla-School",
+"usd": 4,
+"from": []
+},
+{
+"repo": "vgwb/Antura",
+"usd": 4,
+"from": []
+},
+{
+"repo": "XPRIZE/glexp-data-standardization",
+"usd": 4,
+"from": []
+},
+{
+"repo": "curiouslearning/FeedTheMonster",
+"usd": 4,
+"from": []
+},
+{
+"repo": "learningequality/kolibri",
+"usd": 4,
+"from": []
+},
+{
+"repo": "Norad-Eduapp4syria/Norad-Eduapp4syria",
+"usd": 4,
+"from": []
+},
+{
+"repo": "Tangerine-Community/Tangerine",
+"usd": 4,
+"from": []
+},
+{
+"repo": "solhint-community/solhint-community",
+"usd": 4,
+"from": []
+},
+{
+"repo": "OpenZeppelin/openzeppelin-contracts",
+"usd": 4,
+"from": []
+},
+{
+"repo": "Cyfrin/foundry-devops",
+"usd": 4,
+"from": []
+},
+{
+"repo": "chancehudson/poseidon-solidity",
+"usd": 4,
+"from": []
+},
+{
+"repo": "foundry-rs/forge-std",
+"usd": 4,
+"from": []
+},
+{
+"repo": "privacy-scaling-explorations/zk-kit",
+"usd": 4,
+"from": []
+},
+{
+"repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+"usd": 4,
+"from": []
+},
+{
+"repo": "metonym/svelte-highlight",
+"usd": 3,
+"from": []
+},
+{
+"repo": "ovnstable/ovnstable-core",
+"usd": 3,
+"from": []
+}
+]
+}
