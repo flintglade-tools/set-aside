@@ -1,7 +1,7 @@
 {
 "date": "2026-12-28",
 "projects": 175,
-"usd": 127000,
+"usd": 127006,
 "list": [
 {
 "repo": "safe-global/safe-contracts",
@@ -75,14 +75,14 @@
 },
 {
 "repo": "Oky-period-tracker/periodtracker",
-"usd": 1137,
+"usd": 1138,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "UNICEFECAR/parenting-app-bebbo-mobile",
-"usd": 1137,
+"usd": 1138,
 "from": [
 "UNICEF powered Digital Public Goods",
 "My Drip List"
@@ -90,21 +90,21 @@
 },
 {
 "repo": "rapidpro/rapidpro",
-"usd": 1137,
+"usd": 1138,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "primeroIMS/primero",
-"usd": 1137,
+"usd": 1138,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "unicef/hope",
-"usd": 1137,
+"usd": 1138,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
