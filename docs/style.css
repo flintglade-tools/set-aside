@@ -72,11 +72,9 @@ ol.rows li { display: grid; grid-template-columns: 6rem minmax(0, 5fr) minmax(0,
 ol.rows span { font-family: var(--font-outlier); font-size: var(--text-sm); color: var(--color-ink); text-align: right; }
 ol.rows a { overflow-wrap: anywhere; }
 ol.rows small { font-size: var(--text-sm); color: var(--color-muted); overflow-wrap: anywhere; }
-.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
-.steps > div { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-md); display: grid; gap: var(--space-xs); align-content: start; }
 
 @media (max-width: 820px) {
-  .head, .steps, .answer, footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  .head, .answer, footer .wrap { grid-template-columns: minmax(0, 1fr); }
   ol.rows li { grid-template-columns: 4.5rem minmax(0, 1fr); }
   ol.rows small { grid-column: 2; }
 }

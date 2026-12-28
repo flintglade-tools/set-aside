@@ -38,22 +38,22 @@ async function look(raw) {
   if (name) {
     const repo = `${owner}/${name}`, page = `https://www.drips.network/app/projects/github/${repo}`
     jobs.push(onDrips(repo).then((d) =>
-      d.usd >= 0.01 ? answer(usd(d.usd), 'waiting on Drips', p(d.from?.length ? `Set aside through ${d.from.slice(0, 4).join(', ')}${d.from.length > 4 ? ' and others' : ''}.` : 'Set aside by direct donation.'), p(a(page, 'See it and claim it on Drips')))
+      d.usd >= 0.01 ? answer(usd(d.usd), 'waiting on Drips', p(d.from?.length ? `From ${d.from.slice(0, 4).join(', ')}${d.from.length > 4 ? ' and others' : ''}. ` : '', a(page, 'Claim it on Drips'), ', or have ', a('https://docs.oscollective.org/campaigns-and-partnerships/drips', 'Open Source Collective'), ' collect it if they host you.'))
         : answer(d.claimed ? 'Claimed' : 'Nothing', 'waiting on Drips', p(d.claimed ? 'Somebody with access to the repository has already claimed it there.' : 'If the repository was renamed or moved, look up its old name too.')))
       .catch(() => answer('No answer', 'from Drips just now', p(a(page, 'Look on Drips itself')))))
     jobs.push(json(`https://funds.ecosyste.ms/api/v1/projects/lookup?url=https://github.com/${repo}`).then((d) =>
-      d.funding_links?.length ? answer('Payable', 'by Ecosyste.ms Funds', p('It knows how to pay you: ', a(d.preferred_funding_link || d.funding_links[0], (d.preferred_funding_link || d.funding_links[0]).replace('https://', '')), '.'))
-        : answer('Not payable', 'by Ecosyste.ms Funds', p('It tracks your project and found no funding link, so if a fund picks you the share goes to others. Add a ', a('https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository', 'FUNDING.yml'), ' file with GitHub Sponsors or Open Collective in it.')))
+      d.funding_links?.length ? answer('Payable', 'by Ecosyste.ms Funds', p('If a fund picks you, the money goes to ', a(d.preferred_funding_link || d.funding_links[0], (d.preferred_funding_link || d.funding_links[0]).replace('https://', '')), '.'))
+        : answer('Not payable', 'by Ecosyste.ms Funds', p('It has no way to pay you. Add a ', a('https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository', 'FUNDING.yml'), ' file with GitHub Sponsors or Open Collective in it.')))
       .catch((e) => (e.status === 404 ? answer('Not listed', 'by Ecosyste.ms Funds', p('Its funds cover packages many others depend on.')) : null)))
   }
   jobs.push(json(`https://api.github.com/users/${owner}`).then(async (u) => {
     const line = (await (await fetch('coins.txt')).text()).split('\n').find((l) => l.startsWith(u.id + ' '))
-    if (!line) return answer('Nothing', 'in coin fees', p(`No coin on pump.fun sends fees worth noting to ${u.login}.`))
+    if (!line) return answer('Nothing', 'in coin fees', p('No coin on pump.fun is sending them here.'))
     const org = u.type === 'Organization'
-    return answer(`${line.split(' ')[1]} SOL`, `in coin fees for ${u.login}`, p('A stranger launched a coin and pointed its fees here. ', org ? 'For an organization, pump.fun asks a public member to sign in with GitHub, and some have found it doesn’t work.' : 'Only this account can collect them, by signing in with GitHub at pump.fun.'), p('Collecting can look like backing the coin, and it may be taxed.'))
+    return answer(`${line.split(' ')[1]} SOL`, `in coin fees for ${u.login}`, p(org ? 'A public member can try collecting them at pump.fun, which often fails for organizations.' : 'Sign in with GitHub at pump.fun to collect them.', ' It can look like backing the coin, and it may be taxed.'))
   }).catch((e) => (e.status === 404 ? answer('No such account', 'on GitHub', p('Check the spelling.')) : null)))
   out.replaceChildren(...(await Promise.all(jobs)).filter(Boolean))
-  $('note').textContent = `Looked up ${name ? `${owner}/${name}` : owner} just now.`
+  $('note').textContent = ''
 }
 $('look').addEventListener('submit', (e) => { e.preventDefault(); const v = $('repo').value.trim(); history.replaceState(null, '', '?repo=' + encodeURIComponent(v)); look(v) })
 const asked = new URLSearchParams(location.search).get('repo')
