@@ -1,11 +1,11 @@
 {
-"date": "2027-01-01",
+"date": "2027-01-02",
 "projects": 170,
-"usd": 69650,
+"usd": 69024,
 "list": [
 {
 "repo": "safe-global/safe-contracts",
-"usd": 13685,
+"usd": 13632,
 "from": [
 "Radworks Grants Dependencies",
 "radicle-dev/radicle-grants"
@@ -13,7 +13,7 @@
 },
 {
 "repo": "paulmillr/noble-curves",
-"usd": 6924,
+"usd": 6888,
 "from": [
 "wevm/viem",
 "ethers-io/ethers.js",
@@ -36,16 +36,16 @@
 },
 {
 "repo": "microsoft/TypeScript",
-"usd": 1963,
+"usd": 1954,
 "from": [
-"seetadev/Storacha-Solana-SDK",
 "gemstation/gemforge",
-"zap-studio/monorepo"
+"zap-studio/monorepo",
+"seetadev/Storacha-Solana-SDK"
 ]
 },
 {
 "repo": "mochajs/mocha",
-"usd": 1958,
+"usd": 1953,
 "from": [
 "websockets/ws",
 "ethers-io/ethers.js"
@@ -53,14 +53,14 @@
 },
 {
 "repo": "diesel-rs/diesel",
-"usd": 1797,
+"usd": 1791,
 "from": [
 "graphprotocol/graph-node"
 ]
 },
 {
 "repo": "hyperium/hyper",
-"usd": 1797,
+"usd": 1791,
 "from": [
 "graphprotocol/graph-node",
 "alexliesenfeld/httpmock"
@@ -68,21 +68,21 @@
 },
 {
 "repo": "mishoo/UglifyJS",
-"usd": 1598,
+"usd": 1593,
 "from": [
 "ethers-io/ethers.js"
 ]
 },
 {
 "repo": "Oky-period-tracker/periodtracker",
-"usd": 1182,
+"usd": 1113,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "UNICEFECAR/parenting-app-bebbo-mobile",
-"usd": 1182,
+"usd": 1113,
 "from": [
 "UNICEF powered Digital Public Goods",
 "My Drip List"
@@ -90,28 +90,28 @@
 },
 {
 "repo": "rapidpro/rapidpro",
-"usd": 1182,
+"usd": 1113,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "primeroIMS/primero",
-"usd": 1182,
+"usd": 1113,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "unicef/hope",
-"usd": 1182,
+"usd": 1113,
 "from": [
 "UNICEF powered Digital Public Goods"
 ]
 },
 {
 "repo": "tailwindlabs/tailwindcss",
-"usd": 1000,
+"usd": 997,
 "from": [
 "snapshot-labs/snapshot",
 "wslyvh/nexth"
@@ -119,7 +119,7 @@
 },
 {
 "repo": "ethereum/solidity",
-"usd": 924,
+"usd": 920,
 "from": [
 "Zoltu/deterministic-deployment-proxy"
 ]
@@ -133,14 +133,14 @@
 },
 {
 "repo": "avajs/ava",
-"usd": 691,
+"usd": 689,
 "from": [
 "OpenZeppelin/openzeppelin-contracts"
 ]
 },
 {
 "repo": "vuejs/core",
-"usd": 674,
+"usd": 671,
 "from": [
 "My Dependencies \ud83d\udc8e",
 "snapshot-labs/snapshot"
@@ -211,8 +211,13 @@
 ]
 },
 {
+"repo": "kmish9685/realfi-kenyan-women-story",
+"usd": 301,
+"from": []
+},
+{
 "repo": "vitejs/vite",
-"usd": 315,
+"usd": 296,
 "from": [
 "drips-network/app",
 "My Dependencies \ud83d\udc8e",
@@ -221,7 +226,7 @@
 },
 {
 "repo": "ethers-io/ethers.js",
-"usd": 312,
+"usd": 293,
 "from": [
 "ArqosLabs/FilDOS",
 "drips-network/app"
@@ -229,29 +234,24 @@
 },
 {
 "repo": "sveltejs/svelte",
-"usd": 312,
+"usd": 293,
 "from": [
 "Test",
 "drips-network/app"
 ]
 },
 {
-"repo": "kmish9685/realfi-kenyan-women-story",
-"usd": 301,
+"repo": "Microsoft/TypeScript",
+"usd": 280,
 "from": []
 },
 {
 "repo": "chainupcloud/chainupcloud",
-"usd": 294,
+"usd": 276,
 "from": [
 "Test Transaction R4",
 "FIL-RetroPGF-2 Phase 3 Distribution"
 ]
-},
-{
-"repo": "Microsoft/TypeScript",
-"usd": 281,
-"from": []
 },
 {
 "repo": "Modolo-oss/Proofsy-v2",
@@ -358,25 +358,25 @@
 },
 {
 "repo": "oif-admin/funding",
-"usd": 218,
+"usd": 205,
 "from": [
 "Test Transaction 3",
 "FIL-RetroPGF-2: Phase 4 Distribution"
 ]
 },
 {
-"repo": "primitivefinance/arbiter",
-"usd": 187,
-"from": []
+"repo": "eslint/eslint",
+"usd": 174,
+"from": [
+"drips-network/app",
+"websockets/ws",
+"prettier/prettier"
+]
 },
 {
-"repo": "eslint/eslint",
-"usd": 177,
-"from": [
-"seetadev/Storacha-Solana-SDK",
-"drips-network/app",
-"websockets/ws"
-]
+"repo": "primitivefinance/arbiter",
+"usd": 174,
+"from": []
 },
 {
 "repo": "signalapp/libsignal",
@@ -856,28 +856,28 @@
 ]
 },
 {
+"repo": "antlr/antlr4",
+"usd": 79,
+"from": []
+},
+{
 "repo": "storacha/ipfs-car",
-"usd": 80,
+"usd": 75,
 "from": []
 },
 {
 "repo": "solana-foundation/anchor",
-"usd": 80,
+"usd": 75,
 "from": []
 },
 {
 "repo": "solana-foundation/solana-web3.js",
-"usd": 80,
+"usd": 75,
 "from": []
 },
 {
 "repo": "storacha/upload-service",
-"usd": 80,
-"from": []
-},
-{
-"repo": "antlr/antlr4",
-"usd": 79,
+"usd": 75,
 "from": []
 },
 {
@@ -902,12 +902,7 @@
 },
 {
 "repo": "filecoin-project/lotus",
-"usd": 41,
-"from": []
-},
-{
-"repo": "ipfs/kubo",
-"usd": 33,
+"usd": 39,
 "from": []
 },
 {
@@ -916,28 +911,33 @@
 "from": []
 },
 {
+"repo": "ipfs/kubo",
+"usd": 31,
+"from": []
+},
+{
 "repo": "egoist/tsup",
-"usd": 28,
+"usd": 26,
 "from": []
 },
 {
 "repo": "resend/resend-node",
-"usd": 28,
+"usd": 26,
 "from": []
 },
 {
 "repo": "upstash/qstash-js",
-"usd": 28,
+"usd": 26,
 "from": []
 },
 {
 "repo": "expressjs/express",
-"usd": 28,
+"usd": 26,
 "from": []
 },
 {
 "repo": "drizzle-team/drizzle-orm",
-"usd": 28,
+"usd": 26,
 "from": []
 },
 {
@@ -957,22 +957,22 @@
 },
 {
 "repo": "storacha/ucanto",
-"usd": 16,
+"usd": 15,
 "from": []
 },
 {
 "repo": "web3-storage/web3.storage",
-"usd": 16,
+"usd": 15,
 "from": []
 },
 {
 "repo": "orbitdb/orbitdb",
-"usd": 10,
+"usd": 9,
 "from": []
 },
 {
 "repo": "multiformats/js-multiformats",
-"usd": 10,
+"usd": 9,
 "from": []
 },
 {
@@ -988,6 +988,16 @@
 {
 "repo": "twitter/twemoji",
 "usd": 9,
+"from": []
+},
+{
+"repo": "allo-protocol/allo-v2",
+"usd": 4,
+"from": []
+},
+{
+"repo": "cometh-hq/connect-sdk",
+"usd": 4,
 "from": []
 },
 {
@@ -1042,16 +1052,6 @@
 },
 {
 "repo": "Tangerine-Community/Tangerine",
-"usd": 4,
-"from": []
-},
-{
-"repo": "allo-protocol/allo-v2",
-"usd": 4,
-"from": []
-},
-{
-"repo": "cometh-hq/connect-sdk",
 "usd": 4,
 "from": []
 },
